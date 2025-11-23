@@ -1,0 +1,234 @@
+configuration {
+    show-icons:                     true;
+    disable-history:                false;
+    click-to-exit:                  true;
+    location:                       0;
+    hover-select:                   true;
+    me-select-entry:                "MouseSecondary";
+    me-accept-entry:                "MousePrimary";
+}
+* {    
+    /* Base Colors */
+    background:                     #1E1E2Eff;
+    foreground:                     #CDD6F4ff;
+    
+    /* Custom Colors */
+    color11:                        #89B4FAff;
+    color12:                        #6C7086ff;
+    
+    /* Theme Variables */
+    BG:                             @background;
+    BGA:                            @color11;
+    FG:                             @foreground;
+    FGA:                            #F28FADff;
+    BDR:                            @color12;
+    SEL:                            #1E1E2Eff;
+    UGT:                            #F28FADff;
+    IMG:                            #FAE3B0ff;
+    OFF:                            #575268ff;
+    ON:                             #ABE9B3ff;
+    
+    background-color:               transparent;
+    text-color:                     @FG;
+    font:                           "JetBrains Mono 11";
+}
+
+window {
+    transparency:                   "real";
+    background-color:               @BG;
+    text-color:                     @FG;
+    border:                         2px solid;
+    border-color:                   @BDR;
+    border-radius:                  16px;
+    width:                          380px;
+    padding:                        25px;
+    anchor:                         center;
+    x-offset:                       0px;
+    y-offset:                       0px;
+}
+
+mainbox {
+    enabled:                        true;
+    spacing:                        15px;
+    background-color:               transparent;
+    children:                       [ "inputbar", "message", "listview" ];
+}
+
+inputbar {
+    enabled:                        true;
+    spacing:                        10px;
+    padding:                        14px 16px;
+    border-radius:                  12px;
+    background-color:               @BDR;
+    text-color:                     @FG;
+    children:                       [ "prompt", "entry" ];
+}
+
+prompt {
+    enabled:                        true;
+    background-color:               transparent;
+    text-color:                     @BGA;
+    padding:                        0px 8px 0px 0px;
+}
+
+entry {
+    enabled:                        true;
+    background-color:               transparent;
+    text-color:                     @FG;
+    placeholder-color:              @color12;
+    placeholder:                    "Search...";
+    cursor:                         text;
+    blink:                          true;
+}
+
+message {
+    enabled:                        true;
+    margin:                         0px;
+    padding:                        15px;
+    border-radius:                  12px;
+    background-color:               @BDR;
+    text-color:                     @FG;
+}
+
+textbox {
+    background-color:               transparent;
+    text-color:                     inherit;
+    vertical-align:                 0.5;
+    horizontal-align:               0.5;
+    placeholder-color:              @FG;
+    blink:                          true;
+    markup:                         true;
+}
+
+error-message {
+    padding:                        20px;
+    background-color:               @BG;
+    text-color:                     @FG;
+    border-radius:                  12px;
+}
+
+listview {
+    enabled:                        true;
+    columns:                        1;
+    lines:                          7;
+    cycle:                          false;
+    dynamic:                        false;
+    scrollbar:                      false;
+    layout:                         vertical;
+    reverse:                        false;
+    fixed-height:                   true;
+    fixed-columns:                  true;
+    
+    spacing:                        0px;
+    background-color:               transparent;
+    text-color:                     @FG;
+    cursor:                         "default";
+    border:                         0px;
+}
+
+element {
+    enabled:                        true;
+    spacing:                        12px;
+    padding:                        14px 16px;
+    border-radius:                  10px;
+    background-color:               transparent;
+    text-color:                     @FG;
+    cursor:                         pointer;
+}
+
+element normal.normal {
+    background-color:               transparent;
+    text-color:                     @FG;
+}
+
+element normal.urgent {
+    background-color:               @UGT;
+    text-color:                     @BG;
+    border-radius:                  10px;
+}
+
+element normal.active {
+    background-color:               @ON;
+    text-color:                     @BG;
+    border-radius:                  10px;
+}
+
+element selected.normal {
+    background-color:               @BGA;
+    text-color:                     @SEL;
+    border:                         2px solid;
+    border-color:                   @BDR;
+    border-radius:                  10px;
+}
+
+element selected.urgent {
+    background-color:               @UGT;
+    text-color:                     @BG;
+    border-radius:                  10px;
+}
+
+element selected.active {
+    background-color:               @ON;
+    text-color:                     @BG;
+    border-radius:                  10px;
+}
+
+element alternate.normal {
+    background-color:               transparent;
+    text-color:                     @FG;
+}
+
+element alternate.urgent {
+    background-color:               @UGT;
+    text-color:                     @BG;
+    border-radius:                  10px;
+}
+
+element alternate.active {
+    background-color:               @ON;
+    text-color:                     @BG;
+    border-radius:                  10px;
+}
+
+element-icon {
+    background-color:               transparent;
+    text-color:                     inherit;
+    size:                           28px;
+    cursor:                         inherit;
+}
+
+element-text {
+    background-color:               transparent;
+    text-color:                     inherit;
+    highlight:                      inherit;
+    cursor:                         inherit;
+    vertical-align:                 0.5;
+    horizontal-align:               0.0;
+}
+
+case-indicator {
+    enabled:                        true;
+    spacing:                        0;
+    background-color:               transparent;
+    text-color:                     @FG;
+}
+
+mode-switcher {
+    enabled:                        true;
+    spacing:                        10px;
+    background-color:               transparent;
+    text-color:                     @FG;
+}
+
+button {
+    padding:                        12px;
+    border-radius:                  8px;
+    background-color:               @BDR;
+    text-color:                     @FG;
+    cursor:                         pointer;
+}
+
+button selected {
+    background-color:               @BGA;
+    text-color:                     @SEL;
+}
